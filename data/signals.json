@@ -1,136 +1,146 @@
 {
-  "updated_at": "2026-11-28 12:04",
+  "updated_at": "2026-11-29 10:50",
   "trends": [
     {
-      "title": "브론슨 리드",
+      "title": "엘에이 fc 대 세인트루이스 시티 sc",
+      "traffic": 20000,
+      "link": "https://www.google.com/search?q=%EC%97%98%EC%97%90%EC%9D%B4%20fc%20%EB%8C%80%20%EC%84%B8%EC%9D%B8%ED%8A%B8%EB%A3%A8%EC%9D%B4%EC%8A%A4%20%EC%8B%9C%ED%8B%B0%20sc"
+    },
+    {
+      "title": "골프",
+      "traffic": 1000,
+      "link": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+    },
+    {
+      "title": "사고",
       "traffic": 200,
-      "link": "https://www.google.com/search?q=%EB%B8%8C%EB%A1%A0%EC%8A%A8%20%EB%A6%AC%EB%93%9C"
+      "link": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
     },
     {
-      "title": "은평구",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%EC%9D%80%ED%8F%89%EA%B5%AC"
-    },
-    {
-      "title": "타릭 스쿠발",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%ED%83%80%EB%A6%AD%20%EC%8A%A4%EC%BF%A0%EB%B0%9C"
-    },
-    {
-      "title": "의사",
+      "title": "공매도",
       "traffic": 2000,
-      "link": "https://www.google.com/search?q=%EC%9D%98%EC%82%AC"
+      "link": "https://www.google.com/search?q=%EA%B3%B5%EB%A7%A4%EB%8F%84"
     },
     {
-      "title": "뉴스1",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A41"
+      "title": "연금",
+      "traffic": 20000,
+      "link": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
     },
     {
-      "title": "도로",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C"
-    },
-    {
-      "title": "한화솔루션",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
-    },
-    {
-      "title": "대한민국 u-17 축구 국가대표팀",
+      "title": "테슬라",
       "traffic": 500,
-      "link": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20u-17%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
+      "link": "https://www.google.com/search?q=%ED%85%8C%EC%8A%AC%EB%9D%BC"
+    },
+    {
+      "title": "lpga",
+      "traffic": 500,
+      "link": "https://www.google.com/search?q=lpga"
+    },
+    {
+      "title": "배우",
+      "traffic": 500,
+      "link": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
     }
   ],
   "videos": [
     {
       "title": "Extreme Floor Is Lava Challenge!",
       "channel": "Stay Wild",
-      "views": 19031680,
+      "views": 19401798,
       "link": "https://www.youtube.com/watch?v=VdDfMCimAt0"
     },
     {
       "title": "Apple Forgot To Remove The Evidence 📱🫣",
       "channel": "Only Memes",
-      "views": 15953571,
+      "views": 18701714,
       "link": "https://www.youtube.com/watch?v=D4m0cUb9t4E"
+    },
+    {
+      "title": "GTA 33 🤔",
+      "channel": "Toasted Meme",
+      "views": 11348277,
+      "link": "https://www.youtube.com/watch?v=j7KRMI80BGk"
     },
     {
       "title": "@wearehomeboyz “THANKS” LANGUAGE CHALLENGE Pt2 🗣️😂🔥 #viral #explore #trending #comedy #language",
       "channel": "Mkfray",
-      "views": 10500169,
+      "views": 11040069,
       "link": "https://www.youtube.com/watch?v=l3NlL6U7uUg"
     },
     {
-      "title": "Eyelashes with diferent numbers of lashes #shorts #memes #draw",
-      "channel": "VITMI",
-      "views": 10260181,
-      "link": "https://www.youtube.com/watch?v=aklmX90qiFE"
+      "title": "THE SON MEME WILL RETURN IN AVENGERS DOOMSDAY",
+      "channel": "VETZ",
+      "views": 10623833,
+      "link": "https://www.youtube.com/watch?v=poqykplQdLg"
     },
     {
       "title": "\"No Second Chances, Kong That Sort Of Man\" 😭🥀",
       "channel": "SERGEANT",
-      "views": 9051882,
+      "views": 10191116,
       "link": "https://www.youtube.com/watch?v=cq3Nk0gu6zY"
     },
     {
-      "title": "CAT MEMES😺POV: Girls vs Boys in a dance competition #catmemes #memes #relatable #relationship",
-      "channel": "Memes Air",
-      "views": 8912482,
-      "link": "https://www.youtube.com/watch?v=Zfg8rmIJDyQ"
+      "title": "John Good Man Thanksgiving (Family Guy)#familyguy#memes#meme#thanksgiving#cartoon#",
+      "channel": "Lord Tayy",
+      "views": 9558111,
+      "link": "https://www.youtube.com/watch?v=gVlRJFkpt40"
     },
     {
-      "title": "Yoonchae can't escape her own meme 😭 #katseye",
-      "channel": "Everything Eyekons",
-      "views": 8652140,
-      "link": "https://www.youtube.com/watch?v=0WlBL_rDRCk"
-    },
-    {
-      "title": "Movie Scenes That Became Memes",
-      "channel": "kliegnode.",
-      "views": 8635362,
-      "link": "https://www.youtube.com/watch?v=7PeXflD5VlQ"
+      "title": "이모지가 시키는 대로 먹었더니?! 😂 #이모지챌린지 #아이스크림챌린지 #먹방 #아이스크림 #표정챌린지 #리액션 #웃긴영상 #재미있는영상",
+      "channel": "Kiki Pop Fun💕",
+      "views": 8963661,
+      "link": "https://www.youtube.com/watch?v=0y0nobjk9Uc"
     }
   ],
   "news": [
     {
-      "title": "'16년째 작품 0' 원빈, 성수동 뜨기 전 21억에 산 건물이…부동산 '대박...",
-      "link": "https://www.sportschosun.com/entertainment/2026-11-28/202611280100174640016205",
+      "title": "CJ제일제당, 바닐라코와 PHA 알리기 나서…성수동 팝업 인산인해",
+      "link": "http://www.metroseoul.co.kr/article/20261129500044",
       "source": "네이버뉴스"
     },
     {
-      "title": "하이브 ‘시즌그리팅 팝업’ 서울→파리 13개 도시 오픈",
-      "link": "https://sports.khan.co.kr/article/202611281159003?pt=nv",
+      "title": "신세계百 강남점, 테이블웨어 '펠트로스튜디오' 팝업",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=785650",
       "source": "네이버뉴스"
     },
     {
-      "title": "하이브 ‘2027 시즌그리팅’ 팝업, 13개 도시서 연다..12월 3일 더현대 서...",
-      "link": "http://www.breaknews.com/1254982",
+      "title": "클렌징밤 통의 반전…CJ제일제당이 성수동에 행성 띄운 이유",
+      "link": "https://www.mt.co.kr/living/2026/11/29/2026112910252527739",
       "source": "네이버뉴스"
     },
     {
-      "title": "하이브, ‘2027 시즌그리팅’ 팝업 서울 등 세계 13개 도시서 개최",
-      "link": "https://www.seoultimes.news/news/article.html?no=2000102830",
+      "title": "CJ제일제당, 성수서 팝업스토어…바닐라코와 생분해성 소재 'PHA' 체험 확...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509248",
       "source": "네이버뉴스"
     },
     {
-      "title": "세븐틴→아일릿 하이브 뮤직그룹 ‘2027 시즌그리팅’ 팝업 전 세계 13개...",
-      "link": "http://enews.imbc.com/News/RetrieveNewsInfo/526309",
+      "title": "CJ제일제당, 바닐라코와 생분해 소재 알린다…성수동서 팝업",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=01364486645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
       "source": "네이버뉴스"
     },
     {
-      "title": "[스톡 브리핑] 하이브, ‘2027 시즌그리팅 팝업’ 개최…북미·유럽까지...",
-      "link": "https://enter.etoday.co.kr/news/view/305896",
+      "title": "CJ제일제당, 바닐라코와 생분해성 소재 'PHA' 성수 팝업스토어 운영",
+      "link": "https://www.news1.kr/industry/distribution/6369353",
       "source": "네이버뉴스"
     },
     {
-      "title": "덴마크 라이프스타일 브랜드 '리우드(LIEWOOD)', 시현하다 비즈니스와 애...",
-      "link": "https://www.kizmom.com/news/articleView.html?idxno=114233",
+      "title": "\"미성년자 성상품화에도 콜라보?\" 스텔라이브와 협업한 롯데칠성음료, ...",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3452928",
       "source": "네이버뉴스"
     },
     {
       "title": "GS건설, 자이 견본주택 분양상담서 브랜드 체험 공간으로 변화",
       "link": "https://www.cstimes.com/news/articleView.html?idxno=729814",
+      "source": "네이버뉴스"
+    },
+    {
+      "title": "'심곡 파출소' 이수경, 3시간 기다려서 임영웅 굿즈 받았나…객석 폭소...",
+      "link": "https://www.sportschosun.com/entertainment/2026-11-29/202611290100177620016438",
+      "source": "네이버뉴스"
+    },
+    {
+      "title": "국내 진출 40주년 맞은 배스킨라빈스, 무신사와 기념 컬렉션 출시",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=328931",
       "source": "네이버뉴스"
     },
     {
@@ -141,16 +151,6 @@
     {
       "title": "“자니?” 성수 한복판 점령한 ‘전남친 문자’… G마켓, 로고 지운 반전...",
       "link": "https://isplus.com/article/view/isp202611250151",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "부산시, '부캉이' 도시브랜드 대상…이모티콘 5만 건 18분 만에 소진",
-      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=722902",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "여행 가서도 헬스장 찾고 굿즈에 진심…Z세대의 달라진 휴가",
-      "link": "https://www.news1.kr/industry/hotel-tourism/6365913",
       "source": "네이버뉴스"
     }
   ]

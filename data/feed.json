@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-11-29T03:12:24Z",
+  "last_updated": "2026-11-30T03:40:04Z",
   "items": [
+    {
+      "id": "56789b3a",
+      "date": "2026-11-30",
+      "category": "📣 마케팅",
+      "title_ko": "스펙만 보면 BYD, 이름을 보면 테슬라 — 전기차 브랜드, 가격보다 이름값이 이긴다",
+      "summary_ko": "동일 스펙 차량을 브랜드 없이 보여주면 77.3%가 가장 저렴한 BYD를 고르지만, 브랜드를 공개하면 선택은 테슬라 47.0%, 현대 아이오닉 41.6%로 뒤집히고 BYD는 11.5%까지 떨어진다. 전기차 구매 의향이 2년 새 38.2%에서 55.5%로 뛰며 시장이 커지는 가운데, 정작 선택을 가르는 건 스펙이 아니라 브랜드 이미지라는 점이 이번 조사의 핵심이다.",
+      "body_ko": "오픈서베이가 발표한 전기차 트렌드 리포트 2026에 따르면, 동일한 가격·주행거리·사양의 차량 3대를 브랜드 없이 제시했을 때 응답자의 77.3%가 가장 저렴한 BYD 스펙을 선택했다. 그러나 브랜드명을 공개하자 선택 비중은 테슬라 47.0%, 현대 아이오닉 41.6%로 재편되었고, BYD는 11.5%로 급락했다. 가격 경쟁력만으로는 설명되지 않는 브랜드 신뢰도의 힘이 드러나는 대목이다.\n\n브랜드 이미지도 선명하게 갈린다. 테슬라는 혁신적인 기술력(81.9%)은 물론 가격 대비 성능(32.1%)에서도 1위를 차지하며 기술과 가치 두 축을 모두 잡았다. 반면 현대 아이오닉은 구매 후 관리와 A/S(51.3%)에서, BYD는 저렴한 가격(44.9%)에서 각각 강점을 인정받아 소비자가 브랜드마다 다른 기준으로 신뢰를 쌓고 있음을 보여준다.\n\n전기차 하면 가장 먼저 떠오르는 브랜드는 72.3%가 꼽은 테슬라였지만, 실제 운전 경험률은 현대 아이오닉이 65.6%로 가장 높았다. 다만 아이오닉 인지자의 50.2%는 이를 독립 브랜드가 아닌 현대차 모델 중 하나로 인식하고 있었고, 20대에서는 이 비율이 63.6%까지 높아졌다. 테슬라 수준의 강력한 브랜드 포지셔닝까지는 아직 거리가 있는 셈이다.\n\n한편 전체 응답자의 전기차 구매 의향은 2024년 38.2%에서 2026년 55.5%로 17.3%p 상승했고, 전기차 보유자의 84.4%는 다음 차량도 전기차를 선택하겠다고 답해 높은 충성도를 보였다. 중국 전기차 경쟁력을 국산 브랜드와 비슷하거나 더 높다고 보는 응답은 54.5%에 달했으며, 가장 큰 강점으로는 가격 경쟁력(67.1%)이 꼽혔다.",
+      "image_url": "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/11/opensurvey-trend-electric-vehicle-2026-13-e1796002406865.png?w=1058&ssl=1",
+      "images": [
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/11/opensurvey-trend-electric-vehicle-2026-13-e1796002406865.png?w=1058&ssl=1",
+        "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_article_22.png",
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/11/opensurvey-trend-electric-vehicle-2026-7-e1796002351355.png?w=1056&ssl=1",
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/11/opensurvey-trend-electric-vehicle-2026-10-e1796002376626.png?w=1054&ssl=1",
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/11/opensurvey-trend-electric-vehicle-2026-14-e1796002434993.png?w=1062&ssl=1"
+      ],
+      "source": "오픈서베이",
+      "url": "https://blog.opensurvey.co.kr/article/electric-vehicle-2026-2/",
+      "video_url": "",
+      "importance": "medium",
+      "tags": [
+        "Tesla",
+        "테슬라",
+        "BYD",
+        "비야디",
+        "아이오닉",
+        "전기차",
+        "브랜드선호도"
+      ]
+    },
+    {
+      "id": "ca30614e",
+      "date": "2026-11-30",
+      "category": "🎯 브랜딩",
+      "title_ko": "채용 브랜드에 마스코트가 필요한 이유 — GoGetta의 귀여운 반전",
+      "summary_ko": "뉴질랜드 채용 플랫폼 GoGetta가 오클랜드 스튜디오 Marx Design과 함께 마스코트 '기기(Gigi)'를 앞세운 새 아이덴티티를 공개했다. 딱딱하고 무표정한 산업으로 여겨지던 채용 분야에 친근함과 인간미를 불어넣은 사례로 주목받고 있다.",
+      "body_ko": "뉴질랜드 채용 기업 GoGetta가 오클랜드 기반 스튜디오 Marx Design과 함께 새로운 브랜드 아이덴티티를 선보였다. 네이밍과 브랜드 전략부터 비주얼 아이덴티티, 카피라이팅, 일러스트레이션, 모션 디자인, 캠페인, 소셜미디어까지 전 과정을 아우른 작업으로, 기존의 현장직 중심 이미지를 넘어 다음 성장 단계를 준비하기 위한 전환점에서 진행됐다.\n\n이번 리브랜딩의 중심에는 마스코트 '기기(Gigi)'가 있다. 귀엽지만 과하게 엉뚱하거나 거슬리지 않게 그려진 기기는, 사람을 다루는 일임에도 유독 무표정하게 느껴지던 채용 산업에 인간적인 친근함을 더하는 역할을 한다. 컬러 팔레트는 블랙과 화이트, 그리고 형광에 가까운 네온 그린으로 단순하게 구성해 가독성과 브랜드 인지도를 동시에 잡았다. 워드마크는 두꺼운 스트로크와 짧은 어센더를 가진 지오메트릭 산업체를 변형해 사용했고, 대문자 'G'에는 전진을 암시하는 작은 화살표 디테일이 숨어 있다. 보조 서체로는 ABC 디나모(ABC Dinamo)의 Diatype이 헤드라인과 메시지 전반에 쓰였다.\n\n포스터형 레이아웃은 상단에 헤드라인, 하단에 기기를 배치하는 단순한 구조를 기본으로 하며, 때때로 리소그래프 느낌의 스티플 텍스처가 더해진다. 모션 그래픽에서 기기는 언덕을 기어오르거나 프레임 아래에서 고개를 내밀고, 때로는 손가락으로 가리키는 형태로 변신하는 등 다양한 모습으로 등장해 브랜드의 역동성을 강조한다.\n\n일부 카피가 다소 작위적으로 느껴지는 지점이 있지만, 전반적으로 이번 아이덴티티는 전통적으로 무미건조했던 채용 산업에 유쾌함을 더하면서도 진지함을 잃지 않은 사례로 평가된다.",
+      "image_url": "https://bpando.org/wp-content/uploads/GoGetta-Marx-Design-brand-identity-design-bpo-review-green-wordmark.png",
+      "images": [
+        "https://bpando.org/wp-content/uploads/GoGetta-Marx-Design-brand-identity-design-bpo-review-green-wordmark.png",
+        "https://bpando.org/wp-content/uploads/Asset-152x-100.jpg"
+      ],
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/11/24/marx-design-gogetta-recruitment-company-brand-identity-design-mascot/",
+      "video_url": "",
+      "importance": "medium",
+      "tags": [
+        "GoGetta",
+        "고게타",
+        "Marx Design",
+        "마르크스디자인",
+        "마스코트",
+        "브랜드아이덴티티",
+        "리크루트먼트브랜딩"
+      ]
+    },
+    {
+      "id": "9b123c47",
+      "date": "2026-11-30",
+      "category": "🎨 디자인",
+      "title_ko": "비트포트, 어둠 속에서 산성 녹색으로 숨쉬다 — Kurppa Hosk가 재해석한 DJ 컬처의 비주얼 언어",
+      "summary_ko": "2004년부터 전자음악의 거점이었던 Beatport(비트포트)가 신규 모바일 앱 출시에 맞춰 브랜드 아이덴티티를 전면 개편했다. Kurppa Hosk(쿠르파 호스크)는 기존의 소프트웨어식 그래픽 대신 클럽과 레코드백의 날것 질감을 끌어와, 장르마다 다른 타이포그래피와 산성 녹색 포인트로 DJ 컬처와의 접점을 재구축했다.",
+      "body_ko": "비트포트는 2004년부터 전자음악 신의 중심 플랫폼으로 자리해왔지만, 최근 등장한 경쟁 앱들로 인해 DJ 문화와 더 깊이 연결될 필요성을 느꼈다. 3,600만 명의 DJ·프로듀서를 위한 신규 모바일 앱 출시와 함께 공개된 새 아이덴티티는 기능 위주의 소프트웨어 그래픽을 벗어나 클럽룸과 레코드백의 거친 비주얼을 전면에 내세운다. 다크모드 플레이어 화면에는 정사각형 앨범 아트와 빛나는 녹색 웨이브폼, 선명한 녹색 재생 버튼, 그리고 BPM 122, Key 8A 같은 부스 현장용 정보가 함께 배치된다.\n\n하나의 서체로 전자음악의 다양한 세부 장르를 모두 담아내기엔 한계가 있다는 판단 아래, Kurppa Hosk는 모바일 인터페이스는 깔끔한 산세리프 서체로 고정하되 캠페인 그래픽은 장르별로 완전히 다르게 변주했다. 라이트그레이 스펙시트에는 Grime Tech House를 위한 웨이브형 레터링, Richie Hawtin을 위한 초압축 블록체, Exhale Together를 위한 클래식 세리프 대문자, The Short List를 위한 픽셀 비트맵 헤더가 나란히 놓인다. Daylight Sessions는 비트포트의 소문자 b를 알파벳 O 안에 직접 끼워 넣는 식으로 로고를 재치 있게 변형했다. 이 다양성은 그레이 브릭 벽면에 붙은 월페이퍼 포스터에서도 이어져, 독일 테크노풍 블록 레터와 Driving/Peak time 레이아웃, 늘어뜨린 Link/Berlin 형태가 함께 등장한다. 앱 내부의 프로필 카드는 Peggy Gou, Richie Hawtin, Charlotte de Witte의 포트레이트와 BPM 메타데이터가 돋보이도록 디자인을 절제했다.\n\n오프스크린에서는 선명한 블랙, 화이트, 실버 표면을 기본으로 하고, 산성 녹색은 전체를 덮는 색이 아니라 순간적으로 튀는 포인트로만 사용된다. 매트 블랙 명함에는 베를린·로스앤젤레스·덴버 주소가 각 모서리를 따라 수직으로 배치되어 화이트 봉투의 회전된 타이포와 호응한다. 머천다이즈 테이블에는 녹색 모노그램 하나만 박힌 그리드 노트북, 블랙 슬립매트가 달린 실버 턴테이블, 캔버스 토트백, 광택 블랙 배송 파우치, b 엠블럼이 블라인드 엠보싱된 실버 포일 Staff Picks 패키지가 놓인다. 야외 돌벽에 세워진 Charlotte De Witte 투어 빌보드는 반투명 화이트 모노그램을 그의 눈 위에 정확히 겹쳐놓았으며, 매트 블랙 3D 조각들로 쪼개진 형태에서도 비트포트의 기울어진 스템과 열린 카운터는 즉각 알아볼 수 있게 유지된다.",
+      "image_url": "https://cms.abduzeedo.com/sites/default/files/originals/gallery_beatport-kurppahosk-com_1.jpg",
+      "images": [
+        "https://cms.abduzeedo.com/sites/default/files/originals/gallery_beatport-kurppahosk-com_1.jpg",
+        "https://cms.abduzeedo.com/sites/default/files/originals/hero_beatport-kurppahosk-com.jpg",
+        "https://cms.abduzeedo.com/sites/default/files/originals/gallery_beatport-kurppahosk-com_0.jpg",
+        "https://cms.abduzeedo.com/sites/default/files/originals/gallery_beatport-kurppahosk-com_2.jpg",
+        "https://cms.abduzeedo.com/sites/default/files/originals/gallery_beatport-kurppahosk-com_3.jpg"
+      ],
+      "source": "Abduzeedo",
+      "url": "https://abduzeedo.com/beatport-electronic-music-brand-identity-kurppa-hosk/",
+      "video_url": "",
+      "importance": "medium",
+      "tags": [
+        "Beatport",
+        "비트포트",
+        "Kurppa Hosk",
+        "쿠르파호스크",
+        "브랜드아이덴티티",
+        "타이포그래피",
+        "DJ컬처"
+      ]
+    },
     {
       "id": "6533c23d",
       "date": "2026-11-29",

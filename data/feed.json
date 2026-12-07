@@ -1,6 +1,93 @@
 {
-  "last_updated": "2026-12-06T03:26:38Z",
+  "last_updated": "2026-12-07T03:45:47Z",
   "items": [
+    {
+      "id": "5ff8a9e8",
+      "date": "2026-12-07",
+      "category": "📣 마케팅",
+      "title_ko": "GLP-1 이용자를 겨냥한 단백질 음료, AI가 먼저 기획했다 — 출근길 한 병의 공식",
+      "summary_ko": "GLP-1 이용자는 식사 대용으로 음료를 선택하는 비율이 비이용자보다 높고, 최근 한 달간 매 끼니 단백질을 챙긴 비율도 65.9%에 달합니다. 오픈서베이는 이 데이터를 바탕으로 AI 컨셉 스튜디오를 활용해 출근길용 소용량 단백질 음료 컨셉을 직접 설계하고, 합성 페르소나 인터뷰로 보완점을 검증했습니다.",
+      "body_ko": "오픈서베이는 2026 GLP-1 트렌드 리포트에서 발견한 단서를 바탕으로, GLP-1 이용자가 출근길에 간편하게 마실 수 있는 단백질 음료 컨셉을 AI 컨셉 스튜디오로 구체화했습니다. 바로 마실 수 있는 냉장 1회분, 낮은 단맛과 점도, 단백질 성분 표시라는 고정 조건만 제시하고 맛·용량·용기 형태는 AI에게 제안받는 방식으로, 커피·곡물·요거트 계열 36개 아이디어 중 11개를 합성 소비자 평가에 부쳤습니다.\n\n평가 결과 연한 커피 우유, 아몬드 커피, 코코아 커피, 플레인 요거트향이 구매 가능성 상위권을 차지했고, 이 중 아몬드 커피와 플레인 요거트를 합성 페르소나 5명과의 심층 인터뷰로 이어갔습니다. 아몬드 커피는 평소 마시던 출근길 커피를 대체하면서 단백질을 더할 수 있다는 점이 매력으로 꼽혔고, 플레인 요거트는 질문하기 전부터 페르소나 전원이 '12g'이라는 단백질 함량 숫자를 먼저 언급할 만큼 수치 자체가 구매 판단 기준이 됐습니다.\n\n두 컨셉 모두에서 공통적으로 확인된 것은 병 전면에 단백질 함량을 명확히 표시해야 구매로 이어진다는 점입니다. 다만 아몬드 커피는 250mL 2,600원이라는 가격과 용량의 경쟁력을, 플레인 요거트는 210mL 2,900원의 반복 구매 부담과 산미·텁텁함 같은 맛의 디테일을 보완해야 한다는 과제가 남았습니다. 한 손으로 쥐기 쉽고 입구가 좁아 한 모금씩 마시기 편하며 다시 닫을 수 있는 용기 형태 역시 출근길이라는 소비 맥락에서 중요한 조건으로 확인됐습니다.\n\n이번 사례는 트렌드 리포트의 데이터 단서가 AI 컨셉 생성과 합성 소비자 평가를 거쳐 구체적인 제품 후보로 완성되는 과정을 보여줍니다. 고정 축과 변동 축을 명확히 나눠 AI에게 제안받는 방식은, 식음료 신제품 기획에서 소비자 데이터를 빠르게 제품 컨셉으로 전환하는 새로운 워크플로우로 주목할 만합니다.",
+      "image_url": "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/12/03_%EB%8B%A8%EB%B0%B1%EC%A7%88_%EC%9D%8C%EB%A3%8C_%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4_%ED%8F%89%EA%B0%80_TOP10_%EC%A0%9C%EB%AA%A9%ED%8F%AC%ED%95%A8.png?w=1200&ssl=1",
+      "images": [
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/12/03_%EB%8B%A8%EB%B0%B1%EC%A7%88_%EC%9D%8C%EB%A3%8C_%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4_%ED%8F%89%EA%B0%80_TOP10_%EC%A0%9C%EB%AA%A9%ED%8F%AC%ED%95%A8.png?w=1200&ssl=1",
+        "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/26_thumbnail_article_14.png",
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/12/01_%EB%8B%A8%EB%B0%B1%EC%A7%88_%EC%9D%8C%EB%A3%8C_%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4_%EB%B8%8C%EB%A6%AC%ED%94%84.png?w=1240&ssl=1",
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/12/02_%EC%BB%A8%EC%85%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4_%EC%83%9D%EC%84%B1_%ED%99%94%EB%A9%B4.png?w=1178&ssl=1",
+        "https://i0.wp.com/blog.opensurvey.co.kr/wp-content/uploads/2026/12/04_%EB%8B%A8%EB%B0%B1%EC%A7%88_%EC%9D%8C%EB%A3%8C_%EC%BB%A8%EC%85%89%EB%B3%B4%EB%93%9C_%EC%84%A4%EB%AA%85%ED%8F%AC%ED%95%A8.png?w=1546&ssl=1"
+      ],
+      "source": "오픈서베이",
+      "url": "https://blog.opensurvey.co.kr/article/glp-1-2026-1/",
+      "video_url": "",
+      "importance": "medium",
+      "tags": [
+        "GLP-1",
+        "단백질음료",
+        "오픈서베이",
+        "Opensurvey",
+        "제품기획",
+        "AI리서치",
+        "컨셉스튜디오"
+      ]
+    },
+    {
+      "id": "128621aa",
+      "date": "2026-12-07",
+      "category": "🎯 브랜딩",
+      "title_ko": "미슐랭 셰프가 파스타 공장을 사면 생기는 일 — 봉지 대신 원통, 요정이 지킨다",
+      "summary_ko": "미슐랭 2스타 셰프 주세페 이안노티가 2023년 인수한 이탈리아 파스타 공장 '파스타이 산니티(Pastai Sanniti)'가 새 브랜드로 재단장했다. 디자인 스튜디오 레테라7(Lettera7)은 흔한 비닐 포장 대신 미니멀한 원통형 패키지를 택하고, 삼니움 지역 설화 속 장난꾸러기 요정 마짜마우리엘로를 마스코트로 살렸다.",
+      "body_ko": "주세페 이안노티는 자신의 새 라인을 “지구에서 자란 밀”로 만들었다고 짓궂게 소개하며 화제를 모았다. 미슐랭 2스타를 보유한 이 셰프는 2023년 역사적인 산니오 지역의 파스타 공장을 인수했고, 브랜드 재구축은 디자인 스튜디오 레테라7(Lettera7)이 맡았다.\n\n패키지의 중심에는 이탈리아 삼니움 산악 지역 설화 속 장난꾸러기 요정 마짜마우리엘로가 있다. 뾰족한 모자를 쓰고 모든 뚜껑 위에서 빼꼼 고개를 내미는 이 캐릭터는 짓궂은 미소와 큰 눈으로 그려져, 공장 안을 몰래 돌아다니는 연금술사로 재해석됐다. 새하얀 원통형 용기마다 파스타 모양과 조리 시간을 가는 선 드로잉으로 표현한 작은 컬러 태그가 붙고, 파스타 형태에 따라 원통의 높이도 달라져 스파게티가 가장 긴 통에 담긴다.\n\n흔히 예상되는 바스락거리는 비닐 봉지 포장을 과감히 건너뛴 점이 눈에 띈다. 레스토랑의 개성을 식료품 선반으로 옮겨오는 방식을 잘 보여주는 사례이며, 지나치게 유치한 브랜드 세계로 빠지지 않으면서도 장난기를 담아낼 수 있다는 점을 일깨운다.",
+      "image_url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/pastai-sanniti_08-3237f7e7b99590e39c94b04aaf1874cf.jpg?w=2560&quality=70&ssl=1",
+      "images": [
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/pastai-sanniti_08-3237f7e7b99590e39c94b04aaf1874cf.jpg?w=2560&quality=70&ssl=1",
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/dieline-trend-report-2027-00-hero-v3.jpg?w=1920&quality=70&ssl=1",
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/12/YHpNjpPg.jpg?w=1280&quality=70&ssl=1",
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/PTN_Aurora_Hero_export_Social_post_web_hero_image_2048x1152_WM_sRGB_2026-1016.jpg?w=2048&quality=70&ssl=1",
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.03.57-AM.png?w=2282&quality=65&ssl=1"
+      ],
+      "source": "Dieline",
+      "url": "https://thedieline.com/a-michelin-starred-chef-bought-an-old-pasta-factory-and-gave-it-a-little-elf-mascot/",
+      "video_url": "",
+      "importance": "medium",
+      "tags": [
+        "Pastai Sanniti",
+        "파스타이 산니티",
+        "Lettera7",
+        "레테라7",
+        "패키지디자인",
+        "이탈리아브랜딩",
+        "미슐랭셰프"
+      ]
+    },
+    {
+      "id": "86640311",
+      "date": "2026-12-07",
+      "category": "🎨 디자인",
+      "title_ko": "한 건물, 세 브랜드, 하나의 기분 — 서울숲에 뜬 '기분좋은빌딩'",
+      "summary_ko": "오롤리데이, 완두, 밑미가 서울숲 골목 한 건물에 모여 각각 1~3층에 플래그십 스토어, 디저트 숍, 리추얼 공간을 열었다. 쇼핑과 디저트, 마음 돌봄까지 한 동선 안에서 경험하게 한 이 복합 공간은 지난 9월 13일 동시에 문을 열었다.",
+      "body_ko": "서울숲 골목 안쪽, 눈에 잘 띄지 않던 건물 한 동이 '기분좋은빌딩'이라는 이름으로 다시 태어났다. 1층에는 라이프스타일 브랜드 오롤리데이의 플래그십 스토어가, 2층에는 완두콩을 주재료로 한 크리에이티브 디저트 브랜드 완두가, 3층에는 마음성장 플랫폼 밑미의 리추얼 공간이 자리한다. 성수동 연무장길에서 3년간 운영하던 오롤리데이 매장을 옮기며 시작된 프로젝트로, 오롤리데이 박신후 대표가 건물을 발견하고 창업 멤버였던 밑미를 자연스럽게 합류시켰다.\n\n남은 한 층을 채울 브랜드를 고민하던 중, 물건을 파는 오롤리데이와 시간을 경험하는 밑미 사이에 '단번에 기분 좋아지는 음식'이 있으면 좋겠다는 생각에서 아이스크림 브랜드 완두가 탄생했다. 호불호가 적고 귀여운 완두콩을 소재로 삼아 직접 브랜드를 만들었고, 이름도 콩 세 알을 형상화한 WANDOOO로 정했다.\n\n건물 이름은 가장 늦게 정해졌다. 초대장을 준비하며 상징적인 이름을 고민하다 '기분 좋은 빌딩'으로 낙점했고, 오픈 당시 방문객들이 실제로 SNS에 '기분이 좋아졌다'는 후기를 남기면서 이름이 가진 힘을 실감했다고 한다. 각 층의 디자인도 성격에 맞게 다르게 꾸몄다. 1층은 목재 중심의 따뜻한 아지트 같은 분위기로, 2층은 팝업 등으로 확장 가능한 목조 부스 구조로, 3층은 기존 공간의 분위기를 살려 숲이 보이는 통창 아래 리추얼 프로그램을 체험할 수 있게 했다.\n\n세 브랜드는 올겨울 각각의 방식으로 공간을 확장할 계획이다. 완두는 '홈숍집'과 협업해 오니기리·샌드위치·수프 등 팝업 키친을 선보이고, 밑미는 새로운 리추얼 프로그램을 준비 중이며, 건물 외관에는 골목을 꾸미는 '골꾸' 프로젝트가 더해질 예정이다.",
+      "image_url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfMSAg/MDAxNzk2NTY4NDE2MzU4.tkFTxU27IcmahiY7ElhaT1_TWHEEH9nm6jTLUuTjoywg.FPFxhlmwMSFbN2a-4K-2TuzI5_tY6DRLurVsgW6cmgkg.PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2026-11-19_%EC%98%A4%ED%9B%84_9.07.27.png?type=w966",
+      "images": [
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfMSAg/MDAxNzk2NTY4NDE2MzU4.tkFTxU27IcmahiY7ElhaT1_TWHEEH9nm6jTLUuTjoywg.FPFxhlmwMSFbN2a-4K-2TuzI5_tY6DRLurVsgW6cmgkg.PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2026-11-19_%EC%98%A4%ED%9B%84_9.07.27.png?type=w966",
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfMTUg/MDAxNzk2NTY5MDI1NDAy.fWiKKu0kQd8lxX1IhP5HVBza72mH8bPUWwu5gYAOuxUg.FbWqeZtpAUlEHflWVQ2pxJwZ-I5OH16WAv47v5I0NdAg.JPEG/batch_%B9%D8%B9%CC%BD%A3_30.jpg?type=w966",
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfMjA4/MDAxNzk2NTY4OTc1OTM0.QZ7Oubbyf9ohn9nhYS7ueDl7AMhytndNkaUtXUlncM0g.Ym_2c6ep05SZcFKTkCYeSO523xxBtyRyu_inMTJjFUsg.JPEG/batch_%EB%B0%91%EB%AF%B8%EC%88%B2_2.jpg?type=w966",
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfMTkx/MDAxNzk2NTY4NTE4NzQ4.NRSUFB98Yq7yMuoaLIlimdR1cgU_5xhzdSRFnohs3mog.fe7TZHfZUTI2kMWoyW67dLQR1iRKq4xueNpcymeCD1og.JPEG/0D9A0277.JPG?type=w966",
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfMTQ1/MDAxNzk2NTY4NjA3Nzk2.EB-w3jWlUEjP28ZKf-xvpsoLu8PVcM9x1D9yxZClsaUg.rvLoONrZHY5SLMfLSGELk4pS1t4V4EW8gSRUhYUrOz4g.JPEG/0D9A0147.JPG?type=w966"
+      ],
+      "source": "디자인프레스",
+      "url": "https://blog.naver.com/designpress2016/224506551825?fromRss=true&trackingCode=rss",
+      "video_url": "",
+      "importance": "medium",
+      "tags": [
+        "오롤리데이",
+        "Oh Lolly Day",
+        "완두",
+        "Wandooo",
+        "밑미",
+        "서울숲",
+        "복합공간"
+      ]
+    },
     {
       "id": "e04dc4bd",
       "date": "2026-12-06",

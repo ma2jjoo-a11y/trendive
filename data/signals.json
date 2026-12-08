@@ -1,151 +1,156 @@
 {
-  "updated_at": "2026-12-07 11:14",
+  "updated_at": "2026-12-08 15:58",
   "trends": [
     {
-      "title": "강유정",
-      "traffic": 2000,
-      "link": "https://www.google.com/search?q=%EA%B0%95%EC%9C%A0%EC%A0%95"
-    },
-    {
-      "title": "해장와퍼",
+      "title": "파산",
       "traffic": 200,
-      "link": "https://www.google.com/search?q=%ED%95%B4%EC%9E%A5%EC%99%80%ED%8D%BC"
+      "link": "https://www.google.com/search?q=%ED%8C%8C%EC%82%B0"
     },
     {
-      "title": "일본 엔",
-      "traffic": 1000,
-      "link": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%97%94"
-    },
-    {
-      "title": "학교",
+      "title": "수익률",
       "traffic": 200,
-      "link": "https://www.google.com/search?q=%ED%95%99%EA%B5%90"
+      "link": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
     },
     {
-      "title": "피클",
+      "title": "주가",
+      "traffic": 20000,
+      "link": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
+    },
+    {
+      "title": "판결",
       "traffic": 1000,
-      "link": "https://www.google.com/search?q=%ED%94%BC%ED%81%B4"
+      "link": "https://www.google.com/search?q=%ED%8C%90%EA%B2%B0"
     },
     {
-      "title": "샘 올트먼",
-      "traffic": 2000,
-      "link": "https://www.google.com/search?q=%EC%83%98%20%EC%98%AC%ED%8A%B8%EB%A8%BC"
+      "title": "천무 다연장로켓",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EC%B2%9C%EB%AC%B4%20%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93"
     },
     {
-      "title": "애널리스트",
+      "title": "kbs",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=kbs"
+    },
+    {
+      "title": "소유진",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EC%86%8C%EC%9C%A0%EC%A7%84"
+    },
+    {
+      "title": "농축 우라늄",
       "traffic": 100,
-      "link": "https://www.google.com/search?q=%EC%95%A0%EB%84%90%EB%A6%AC%EC%8A%A4%ED%8A%B8"
-    },
-    {
-      "title": "김시우",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%EA%B9%80%EC%8B%9C%EC%9A%B0"
+      "link": "https://www.google.com/search?q=%EB%86%8D%EC%B6%95%20%EC%9A%B0%EB%9D%BC%EB%8A%84"
     }
   ],
   "videos": [
     {
+      "title": "\"Always That Hard Working Asian Guy\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 30856352,
+      "link": "https://www.youtube.com/watch?v=8rwMsqdeutg"
+    },
+    {
       "title": "he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny",
       "channel": "NoobyYT",
-      "views": 25113100,
+      "views": 29591665,
       "link": "https://www.youtube.com/watch?v=Shg774toVBA"
     },
     {
       "title": "She Had Some Scores To Settle😔✌️",
       "channel": "Zynkster",
-      "views": 22403034,
+      "views": 23605927,
       "link": "https://www.youtube.com/watch?v=e8-wWDnP9Uk"
     },
     {
       "title": "The bird is traumatized for Life 😭",
       "channel": "icebath",
-      "views": 18749056,
+      "views": 19293953,
       "link": "https://www.youtube.com/watch?v=wuv7hwi-o9c"
-    },
-    {
-      "title": "Herbert gotta chill 💀",
-      "channel": "zkoob",
-      "views": 16971556,
-      "link": "https://www.youtube.com/watch?v=7B6YkRaNeIg"
     },
     {
       "title": "\"I'm Great With Kids\" 😭🥀",
       "channel": "LARRY",
-      "views": 14522564,
+      "views": 14575724,
       "link": "https://www.youtube.com/watch?v=AKCAlUhnEV4"
     },
     {
       "title": "\"The Society Of Uncompromising\" 😭🥀",
       "channel": "SERGEANT",
-      "views": 13168580,
+      "views": 13953957,
       "link": "https://www.youtube.com/watch?v=S5EGde18XGc"
     },
     {
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
       "channel": "Nutshell Animations",
-      "views": 12490891,
+      "views": 13104822,
       "link": "https://www.youtube.com/watch?v=yJ2hgJHv_hA"
     },
     {
       "title": "Kung Fu Fighting Challenge🫣🫣🫣 #comedy #spaß #funny #kungfu #challenge #shorts",
       "channel": "FunFam4Life",
-      "views": 12050970,
+      "views": 13048696,
       "link": "https://www.youtube.com/watch?v=PZcYxaHyOPA"
     }
   ],
   "news": [
     {
-      "title": "캡콤 공식 팝업스토어 '캡콤 스토어 서울' 28일 열려",
-      "link": "https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=157956",
+      "title": "엔야뮤직, DDP서 브랜드 팝업스토어 운영…‘정한·조슈아’ 협업 제품...",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612080221",
       "source": "네이버뉴스"
     },
     {
-      "title": "새해 결심, AI와 다시 짠다… 오픈AI, 성수에 '닷츠' 체험 팝업 '닷생본...",
-      "link": "https://kr.aving.net/news/articleView.html?idxno=1817882",
+      "title": "엔야뮤직, 서울 DDP서 팝업스토어 운영…세븐틴 협업 제품 전시",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028624",
       "source": "네이버뉴스"
     },
     {
-      "title": "BYD코리아, 라이언과 10주년 기념 협업…고객 접점 확대",
-      "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126329",
+      "title": "씰리침대, '씰리 아뜰리에 장인의 손길' 성료...나전공예 협업으로 장인...",
+      "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319934",
       "source": "네이버뉴스"
     },
     {
-      "title": "블랙핑크 로제, new trick 롤리팝폰케이스 컬래버 공개",
-      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294390",
+      "title": "지방시대 엑스포, 10일 청주서 개막…디저트 팝업·AI 체험 등 '참여형'...",
+      "link": "https://www.etnews.com/20261208000388",
       "source": "네이버뉴스"
     },
     {
-      "title": "아웃백, 연말 매장 꾸미기에 히어로 IP까지…외식업계 '공간 마케팅' 경...",
-      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587453838096",
+      "title": "풀무원푸드머스, 위글위글과 첫 브랜드 협업 꾸러미 선봬…키즈 시장 공...",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215820",
       "source": "네이버뉴스"
     },
     {
-      "title": "하나투어, 'Be a Mingler' 캠페인…국내외 7개 도시서 '글로벌 밍글링 타...",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371420",
+      "title": "갸루 치이카와, 제2탄 컬렉션 나온다⋯배송ㆍ서울 팝업 일정은?",
+      "link": "https://www.etoday.co.kr/news/view/2658173",
       "source": "네이버뉴스"
     },
     {
-      "title": "하나투어, ‘Be a Mingler’ 캠페인 시작…1인 여행객 공략 확대",
-      "link": "https://www.fntimes.com/html/view.php?ud=202612071042312534b5b890e35c_18",
+      "title": "풀무원푸드머스, 위글위글 협업 '해피 위글 크리스마스 꾸러미' 출시",
+      "link": "https://www.maxmovie.com/news/articleView.html?idxno=503342",
       "source": "네이버뉴스"
     },
     {
-      "title": "하나투어, '밍글링 투어' 리브랜딩… 국내외 7개 도시서 네트워킹 행사",
-      "link": "https://www.newspim.com/news/view/20261207000327",
+      "title": "풀무원푸드머스, 위글위글과 협업 '크리스마스 꾸러미' 출시",
+      "link": "http://www.beyondpost.co.kr/view.php?ud=20261208082028424446a9e4dd7f_30",
       "source": "네이버뉴스"
     },
     {
-      "title": "은평성모병원, '대한민국 공공브랜드대상' 최우수상 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243339",
+      "title": "[오늘의신상]\"위글위글 협업 간식 에디션\"… '해피 위글 크리스마스 꾸...",
+      "link": "https://view.asiae.co.kr/article/2026120808022366994",
       "source": "네이버뉴스"
     },
     {
-      "title": "아모레퍼시픽, 22일까지 '아세페' 개최…헌터 협업·단독 상품 84종 선봬",
-      "link": "https://www.thepowernews.co.kr/view.php?ud=202612071108281723de3f0aa1be_7",
+      "title": "풀무원푸드머스, 위글위글 협업 '해피 위글 크리스마스 꾸러미' 출시",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=787918",
       "source": "네이버뉴스"
     },
     {
-      "title": "\"천사·씨앗 캐릭터가 AI 규칙까지 품었다\"… 삼육대, '수야·수호' 120주...",
-      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133718",
+      "title": "은평성모병원, 생명 존중 가치 전한 광고 캠페인으로 '최우수상' 영예",
+      "link": "https://www.k-health.com/news/articleView.html?idxno=102690",
+      "source": "네이버뉴스"
+    },
+    {
+      "title": "롯데면세점, '코리아디자인어워드 2026' 브랜드 부문 최우수상 수상",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027072",
       "source": "네이버뉴스"
     }
   ]

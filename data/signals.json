@@ -1,121 +1,101 @@
 {
-  "updated_at": "2026-12-11 19:46",
+  "updated_at": "2026-12-12 19:53",
   "trends": [
     {
-      "title": "서울 sk 대 부산 kcc",
-      "traffic": 1000,
-      "link": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
-    },
-    {
-      "title": "birkenstock",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=birkenstock"
-    },
-    {
-      "title": "삼성 갤럭시 폴드",
-      "traffic": 1000,
-      "link": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%ED%8F%B4%EB%93%9C"
-    },
-    {
-      "title": "박상원",
+      "title": "도경완",
       "traffic": 200,
-      "link": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
+      "link": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
     },
     {
-      "title": "경찰청",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0%EC%B2%AD"
-    },
-    {
-      "title": "제임스 네일",
-      "traffic": 1000,
-      "link": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%84%A4%EC%9D%BC"
-    },
-    {
-      "title": "경기남부경찰청",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EA%B2%BD%EC%B0%B0%EC%B2%AD"
-    },
-    {
-      "title": "약수역",
+      "title": "icc cwc qualifiers playoff",
       "traffic": 500,
-      "link": "https://www.google.com/search?q=%EC%95%BD%EC%88%98%EC%97%AD"
+      "link": "https://www.google.com/search?q=icc%20cwc%20qualifiers%20playoff"
+    },
+    {
+      "title": "박현호",
+      "traffic": 5000,
+      "link": "https://www.google.com/search?q=%EB%B0%95%ED%98%84%ED%98%B8"
+    },
+    {
+      "title": "풀무원",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%ED%92%80%EB%AC%B4%EC%9B%90"
+    },
+    {
+      "title": "프랑스",
+      "traffic": 100,
+      "link": "https://www.google.com/search?q=%ED%94%84%EB%9E%91%EC%8A%A4"
+    },
+    {
+      "title": "이지호",
+      "traffic": 500,
+      "link": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
+    },
+    {
+      "title": "인벤",
+      "traffic": 500,
+      "link": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
+    },
+    {
+      "title": "광주",
+      "traffic": 100,
+      "link": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC"
     }
   ],
   "videos": [
     {
-      "title": "The bird is traumatized for Life 😭",
-      "channel": "icebath",
-      "views": 21897837,
-      "link": "https://www.youtube.com/watch?v=wuv7hwi-o9c"
+      "title": "She Had Some Scores To Settle😔✌️",
+      "channel": "Zynkster",
+      "views": 29510133,
+      "link": "https://www.youtube.com/watch?v=e8-wWDnP9Uk"
     },
     {
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
       "channel": "Nutshell Animations",
-      "views": 15742576,
+      "views": 16717930,
       "link": "https://www.youtube.com/watch?v=yJ2hgJHv_hA"
+    },
+    {
+      "title": "Ranking Best Of Iconic Voice Meme #bestplayer #originalsoundtrack #moments",
+      "channel": "Rankrizz",
+      "views": 16306179,
+      "link": "https://www.youtube.com/watch?v=A2oJ8NgCEVY"
+    },
+    {
+      "title": "Who will tell bro😭💔 #shorts #meme #viral",
+      "channel": "KLIPYCAT",
+      "views": 14692299,
+      "link": "https://www.youtube.com/watch?v=GHk3mH9oT5E"
+    },
+    {
+      "title": "\"What If He Had A Shovel\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 13291999,
+      "link": "https://www.youtube.com/watch?v=LBwJdqSDbPk"
     },
     {
       "title": "How To Choose Ice Cream Date Night Challenge! 🍨",
       "channel": "Jojo Sim",
-      "views": 10937099,
+      "views": 13060040,
       "link": "https://www.youtube.com/watch?v=wzjPnPYLGh4"
-    },
-    {
-      "title": "Nokia Really Has No Weaknesses 🥱📸",
-      "channel": "Only Memes",
-      "views": 10667070,
-      "link": "https://www.youtube.com/watch?v=9CuCVB7S87U"
     },
     {
       "title": "Bro has a sixth sense for food",
       "channel": "Verzen",
-      "views": 10293677,
+      "views": 10712566,
       "link": "https://www.youtube.com/watch?v=onnJDjXuIyA"
-    },
-    {
-      "title": "Ranking Best Of Meme Sounds",
-      "channel": "MrPurifiedWater",
-      "views": 8684635,
-      "link": "https://www.youtube.com/watch?v=B0cFdUNerAs"
-    },
-    {
-      "title": "Just let us go🫩 #memes #school #meme",
-      "channel": "Klocu",
-      "views": 8284116,
-      "link": "https://www.youtube.com/watch?v=7wxIYVVqR1c"
     },
     {
       "title": "They Kept This 18 Year Old Meme ALIVE in GTA 6?! #shorts #gaming #gta6 #gtavi",
       "channel": "LOLIK",
-      "views": 8186920,
+      "views": 10265888,
       "link": "https://www.youtube.com/watch?v=3RCcncnC91w"
     }
   ],
   "news": [
     {
-      "title": "농구천재 강백호의 본명은? 대원씨아이, 슬램덩크 디 오리진 팝업스토어...",
-      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171713",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "크리스마스 성큼···연말 나들이 명소 노리는 '뷰티 팝업'",
-      "link": "http://www.finomy.com/news/articleView.html?idxno=269698",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "200평 규모 5개 존 한국 한정 MD 65종… 대원씨아이, '슬램덩크' 원명 복...",
-      "link": "https://gamefocus.co.kr/detail.php?number=181214",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "[車업계 이모저모] 수입·럭셔리카 업계, 도심 팝업·패션 협업·콘셉트...",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154971",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "해브어웨일, 성수 넘어 더현대…성장 보폭 확대",
-      "link": "http://www.ktnews.com/news/articleView.html?idxno=150883",
+      "title": "롯데免, 월드타워점에 지미추 정식 매장 오픈…제주 팝업 이어 고객 접...",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216277",
       "source": "네이버뉴스"
     },
     {
@@ -149,8 +129,13 @@
       "source": "네이버뉴스"
     },
     {
-      "title": "[초점] 삼양식품 '3세' 전병우, 리브랜딩으로 신사업 돌파구 찾나…'포...",
-      "link": "http://www.newswatch.kr/news/articleView.html?idxno=82312",
+      "title": "\"곰탕 몇 번까지 끓일 수 있나\"…K콘텐츠, IP 수익화에 사활[콘텐츠산업...",
+      "link": "https://www.fnnews.com/news/202612121755394844",
+      "source": "네이버뉴스"
+    },
+    {
+      "title": "신작 '아스트라에 오라티오' 출시를 앞둔 엔씨, 팬덤 확보에 '사활'",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425751",
       "source": "네이버뉴스"
     }
   ]

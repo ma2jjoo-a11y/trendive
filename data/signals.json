@@ -1,101 +1,106 @@
 {
-  "updated_at": "2026-12-12 19:53",
+  "updated_at": "2026-12-13 17:59",
   "trends": [
     {
-      "title": "도경완",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
+      "title": "아르헨티나",
+      "traffic": 100,
+      "link": "https://www.google.com/search?q=%EC%95%84%EB%A5%B4%ED%97%A8%ED%8B%B0%EB%82%98"
     },
     {
-      "title": "icc cwc qualifiers playoff",
+      "title": "ind vs sl",
       "traffic": 500,
-      "link": "https://www.google.com/search?q=icc%20cwc%20qualifiers%20playoff"
+      "link": "https://www.google.com/search?q=ind%20vs%20sl"
     },
     {
-      "title": "박현호",
+      "title": "부산 kcc 대 대구 한국가스공사",
+      "traffic": 1000,
+      "link": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+    },
+    {
+      "title": "유가",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EC%9C%A0%EA%B0%80"
+    },
+    {
+      "title": "홍준표",
+      "traffic": 500,
+      "link": "https://www.google.com/search?q=%ED%99%8D%EC%A4%80%ED%91%9C"
+    },
+    {
+      "title": "아파트",
       "traffic": 5000,
-      "link": "https://www.google.com/search?q=%EB%B0%95%ED%98%84%ED%98%B8"
+      "link": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
     },
     {
-      "title": "풀무원",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%ED%92%80%EB%AC%B4%EC%9B%90"
-    },
-    {
-      "title": "프랑스",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%ED%94%84%EB%9E%91%EC%8A%A4"
-    },
-    {
-      "title": "이지호",
+      "title": "동국제강(포항공장)",
       "traffic": 500,
-      "link": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
+      "link": "https://www.google.com/search?q=%EB%8F%99%EA%B5%AD%EC%A0%9C%EA%B0%95%28%ED%8F%AC%ED%95%AD%EA%B3%B5%EC%9E%A5%29"
     },
     {
-      "title": "인벤",
-      "traffic": 500,
-      "link": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
-    },
-    {
-      "title": "광주",
+      "title": "australia vs new zealand",
       "traffic": 100,
-      "link": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC"
+      "link": "https://www.google.com/search?q=australia%20vs%20new%20zealand"
     }
   ],
   "videos": [
     {
-      "title": "She Had Some Scores To Settle😔✌️",
-      "channel": "Zynkster",
-      "views": 29510133,
-      "link": "https://www.youtube.com/watch?v=e8-wWDnP9Uk"
+      "title": "\"Also This Movie Is Top Secret\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 70034519,
+      "link": "https://www.youtube.com/watch?v=ogY9xDicvAE"
+    },
+    {
+      "title": "he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny",
+      "channel": "NoobyYT",
+      "views": 39421021,
+      "link": "https://www.youtube.com/watch?v=Shg774toVBA"
     },
     {
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
       "channel": "Nutshell Animations",
-      "views": 16717930,
+      "views": 17749008,
       "link": "https://www.youtube.com/watch?v=yJ2hgJHv_hA"
-    },
-    {
-      "title": "Ranking Best Of Iconic Voice Meme #bestplayer #originalsoundtrack #moments",
-      "channel": "Rankrizz",
-      "views": 16306179,
-      "link": "https://www.youtube.com/watch?v=A2oJ8NgCEVY"
-    },
-    {
-      "title": "Who will tell bro😭💔 #shorts #meme #viral",
-      "channel": "KLIPYCAT",
-      "views": 14692299,
-      "link": "https://www.youtube.com/watch?v=GHk3mH9oT5E"
-    },
-    {
-      "title": "\"What If He Had A Shovel\" 😭🥀",
-      "channel": "SERGEANT",
-      "views": 13291999,
-      "link": "https://www.youtube.com/watch?v=LBwJdqSDbPk"
     },
     {
       "title": "How To Choose Ice Cream Date Night Challenge! 🍨",
       "channel": "Jojo Sim",
-      "views": 13060040,
+      "views": 15245737,
       "link": "https://www.youtube.com/watch?v=wzjPnPYLGh4"
+    },
+    {
+      "title": "\"What If He Had A Shovel\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 13787734,
+      "link": "https://www.youtube.com/watch?v=LBwJdqSDbPk"
+    },
+    {
+      "title": "Ranking Best Of Meme Sounds",
+      "channel": "MrPurifiedWater",
+      "views": 13018381,
+      "link": "https://www.youtube.com/watch?v=B0cFdUNerAs"
     },
     {
       "title": "Bro has a sixth sense for food",
       "channel": "Verzen",
-      "views": 10712566,
+      "views": 11530298,
       "link": "https://www.youtube.com/watch?v=onnJDjXuIyA"
     },
     {
       "title": "They Kept This 18 Year Old Meme ALIVE in GTA 6?! #shorts #gaming #gta6 #gtavi",
       "channel": "LOLIK",
-      "views": 10265888,
+      "views": 10659361,
       "link": "https://www.youtube.com/watch?v=3RCcncnC91w"
     }
   ],
   "news": [
     {
-      "title": "롯데免, 월드타워점에 지미추 정식 매장 오픈…제주 팝업 이어 고객 접...",
-      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216277",
+      "title": "전북창조혁신센터 '메이드 인 전북 팝업스토어' 운영",
+      "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059939",
+      "source": "네이버뉴스"
+    },
+    {
+      "title": "대구신세계, 프리미엄 편집숍 ‘노클레임’ 팝업 운영",
+      "link": "https://www.kbmaeil.com/article/20261213500183",
       "source": "네이버뉴스"
     },
     {
@@ -119,23 +124,8 @@
       "source": "네이버뉴스"
     },
     {
-      "title": "자체 브랜드로 증명한 기획·유통 공식, 'K-브랜드 벤처스튜디오'로 확...",
-      "link": "https://www.handmk.com/news/articleView.html?idxno=45981",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "SOOP \"내년 홀로라이브 음원 협업 추진, 글로벌 진출 박차\"",
-      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63112",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "\"곰탕 몇 번까지 끓일 수 있나\"…K콘텐츠, IP 수익화에 사활[콘텐츠산업...",
-      "link": "https://www.fnnews.com/news/202612121755394844",
-      "source": "네이버뉴스"
-    },
-    {
-      "title": "신작 '아스트라에 오라티오' 출시를 앞둔 엔씨, 팬덤 확보에 '사활'",
-      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425751",
+      "title": "거창군 관광브랜드 디자인 공모전, 수상작 최종 선정",
+      "link": "http://www.gndomin.com/news/articleView.html?idxno=500696",
       "source": "네이버뉴스"
     }
   ]

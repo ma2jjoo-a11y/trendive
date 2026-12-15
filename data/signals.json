@@ -1,151 +1,156 @@
 {
-  "updated_at": "2026-12-14 18:19",
+  "updated_at": "2026-12-16 00:14",
   "trends": [
     {
-      "title": "조명우",
+      "title": "리사",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+    },
+    {
+      "title": "재판",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EC%9E%AC%ED%8C%90"
+    },
+    {
+      "title": "전청조",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EC%A0%84%EC%B2%AD%EC%A1%B0"
+    },
+    {
+      "title": "김도현",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%ED%98%84"
+    },
+    {
+      "title": "김희애",
+      "traffic": 100,
+      "link": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
+    },
+    {
+      "title": "ppi",
+      "traffic": 200,
+      "link": "https://www.google.com/search?q=ppi"
+    },
+    {
+      "title": "유럽",
       "traffic": 1000,
-      "link": "https://www.google.com/search?q=%EC%A1%B0%EB%AA%85%EC%9A%B0"
+      "link": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD"
     },
     {
-      "title": "래미안원베일리",
+      "title": "이마트 트레이더스",
       "traffic": 200,
-      "link": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
-    },
-    {
-      "title": "문형배",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%EB%AC%B8%ED%98%95%EB%B0%B0"
-    },
-    {
-      "title": "mbc 가요대제전",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=mbc%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%9C%EC%A0%84"
-    },
-    {
-      "title": "녹십자",
-      "traffic": 100,
-      "link": "https://www.google.com/search?q=%EB%85%B9%EC%8B%AD%EC%9E%90"
-    },
-    {
-      "title": "우지원",
-      "traffic": 2000,
-      "link": "https://www.google.com/search?q=%EC%9A%B0%EC%A7%80%EC%9B%90"
-    },
-    {
-      "title": "서울특별시",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C"
-    },
-    {
-      "title": "바이올린",
-      "traffic": 200,
-      "link": "https://www.google.com/search?q=%EB%B0%94%EC%9D%B4%EC%98%AC%EB%A6%B0"
+      "link": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8A%A4"
     }
   ],
   "videos": [
     {
+      "title": "\"Also This Movie Is Top Secret\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 75323433,
+      "link": "https://www.youtube.com/watch?v=ogY9xDicvAE"
+    },
+    {
+      "title": "\"What Abt The Granpa\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 41270445,
+      "link": "https://www.youtube.com/watch?v=fvoHUce8N5g"
+    },
+    {
       "title": "he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny",
       "channel": "NoobyYT",
-      "views": 39739307,
+      "views": 40271714,
       "link": "https://www.youtube.com/watch?v=Shg774toVBA"
     },
     {
       "title": "How To Choose Ice Cream Date Night Challenge! 🍨",
       "channel": "Jojo Sim",
-      "views": 17998586,
+      "views": 20168431,
       "link": "https://www.youtube.com/watch?v=wzjPnPYLGh4"
-    },
-    {
-      "title": "Ranking Best Of Iconic Voice Meme #bestplayer #originalsoundtrack #moments",
-      "channel": "Rankrizz",
-      "views": 17366532,
-      "link": "https://www.youtube.com/watch?v=A2oJ8NgCEVY"
-    },
-    {
-      "title": "\"What If He Had A Shovel\" 😭🥀",
-      "channel": "SERGEANT",
-      "views": 14336634,
-      "link": "https://www.youtube.com/watch?v=LBwJdqSDbPk"
     },
     {
       "title": "Dan thy Vs Lie makeup Who ate?? #transition #viral #challenge #shorts",
       "channel": "GlowFlip",
-      "views": 12918690,
+      "views": 15589405,
       "link": "https://www.youtube.com/watch?v=j8pNxhqgBlo"
+    },
+    {
+      "title": "\"What If He Had A Shovel\" 😭🥀",
+      "channel": "SERGEANT",
+      "views": 14443531,
+      "link": "https://www.youtube.com/watch?v=LBwJdqSDbPk"
     },
     {
       "title": "Bro has a sixth sense for food",
       "channel": "Verzen",
-      "views": 12796530,
+      "views": 13151240,
       "link": "https://www.youtube.com/watch?v=onnJDjXuIyA"
     },
     {
       "title": "\"Yup, that's your daughter\" 😭🥀",
       "channel": "SERGEANT",
-      "views": 10945074,
+      "views": 12142518,
       "link": "https://www.youtube.com/watch?v=_5G8hlx_G5c"
-    },
-    {
-      "title": "They Kept This 18 Year Old Meme ALIVE in GTA 6?! #shorts #gaming #gta6 #gtavi",
-      "channel": "LOLIK",
-      "views": 10821588,
-      "link": "https://www.youtube.com/watch?v=3RCcncnC91w"
     }
   ],
   "news": [
     {
-      "title": "경남 K-뷰티&푸드, 소비재기업 한류타고 인도네시아 수출시장 공략",
-      "link": "http://www.gndomin.com/news/articleView.html?idxno=501012",
+      "title": "지역 농산물 협업 식품·외식 기업 정부 표창",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087064",
       "source": "네이버뉴스"
     },
     {
-      "title": "일본 오하요유업, 서울 성수동서 크리스마스 팝업스토어 운영",
-      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140162&t=NN",
+      "title": "클라랑스, 프라이빗 스파 행사 성료…현미온미, 서촌 연말 팝업",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=790052",
       "source": "네이버뉴스"
     },
     {
-      "title": "Deepp(딥), 성수서 첫 팝업스토어 운영",
-      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140166&t=NN",
+      "title": "'10억 성수동 팝업스토어 삭감' 전남광주 첫 본예산 예결위 통과",
+      "link": "https://www.news1.kr/local/gwangju-jeonnam/6388071",
       "source": "네이버뉴스"
     },
     {
-      "title": "세븐일레븐, 성수동서 '하정우 마키키 와인' 팝업 연다",
-      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890669",
+      "title": "따끈한 마녀스프, 고양이와 스프 '샐러디' 컬래버 공개",
+      "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785635",
       "source": "네이버뉴스"
     },
     {
-      "title": "세븐일레븐 '하정우 마키키 와인 팝업스토어' 운영·글로벌 디저트 고객...",
-      "link": "https://www.wsobi.com/news/articleView.html?idxno=400478",
+      "title": "프랭크버거, '진격의 거인' 연말 특별 콜라보 예고",
+      "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301263",
       "source": "네이버뉴스"
     },
     {
-      "title": "올에프엔비 족발야시장, 버추얼 스트리머와 크리스마스 이브 콜라보",
-      "link": "http://www.beyondpost.co.kr/view.php?ud=20261208112903995237600e7ec7_30",
+      "title": "트리앤씨, '듄 파트 3' 개봉 기념 스페셜 콜라보…사막을 담은 K뷰티",
+      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283768",
       "source": "네이버뉴스"
     },
     {
-      "title": "하나금융·이디야 협업, 발달장애인 예술 작품 담은 ‘이디야카드’ 출...",
-      "link": "https://www.sportsseoul.com/news/read/1656391?ref=naver",
+      "title": "\"연말 크리스마스 시즌\" 세븐일레븐, 팝업 메카 성수동에 '하정우 마키...",
+      "link": "https://www.sommeliertimes.com/news/articleView.html?idxno=131997",
       "source": "네이버뉴스"
     },
     {
-      "title": "하정우 결혼식 답례품 와인, 세븐일레븐 팝업서 만난다",
-      "link": "https://www.newsis.com/view/NISX20261214_0003907489",
+      "title": "네오위즈 ‘고양이와 스프’, 샐러디와 콜라보 시작… 마녀스프 신메뉴...",
+      "link": "https://game.donga.com/125593/",
       "source": "네이버뉴스"
     },
     {
-      "title": "충무타올 ‘클라우망’, 미니언즈 IP 활용한 국내 생산 타월 선보여",
-      "link": "https://view.asiae.co.kr/article/2026121410120945643",
+      "title": "아카라치, 캐릭터 '가나디'와 콜라보 얼굴 형태 미니 카메라 출시",
+      "link": "https://www.hinews.co.kr/view.php?ud=2026121415035570039284fa285d_48",
       "source": "네이버뉴스"
     },
     {
-      "title": "지지고, 석 달 연속 리브랜딩 매장 오픈… 경북대점 12월 15일 문 연다",
-      "link": "https://www.gosiweek.com/article/1065588177821314",
+      "title": "네오위즈 '고양이와 스프', 샐러디와 겨울 콜라보…한정 메뉴 3종",
+      "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307128",
       "source": "네이버뉴스"
     },
     {
-      "title": "산타 호출부터 핑크빛 굿즈까지… 호텔업계, ‘취향 맞춤형’ 크리스마...",
-      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/14/2026121480184.html",
+      "title": "네오위즈 '고양이와 스프', 샐러디와 겨울맞이 컬래버… 한정 메뉴 '마녀...",
+      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117964",
+      "source": "네이버뉴스"
+    },
+    {
+      "title": "'승리의 여신: 니케' 오케스트라 콘서트 예매 시작! 관람객 특전 굿즈 공...",
+      "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229090",
       "source": "네이버뉴스"
     }
   ]
